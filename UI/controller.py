@@ -85,4 +85,5 @@ class Controller:
         # il value del dropdown è la key dell'opzione, cioè l'id della stazione
         id_stazione = int(e.control.value)
         self._current_stazione = next((s for s in self._model.get_nodes() if s.id == id_stazione), None)
+
         print("Stazione selezionata:", self._current_stazione)
